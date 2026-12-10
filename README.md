@@ -1,7 +1,4 @@
 
-<p align="center">
-  <img src="logo.png" alt="BTCbaba Logo" width="150"/>
-</p>
 
 # BTCbaba
 
